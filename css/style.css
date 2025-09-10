@@ -1,0 +1,670 @@
+
+:root{
+    --main-color: #0062D3;
+    --dev-letters:10;
+    --des-letters:9;
+    --lar-letters:14;
+
+}
+
+.text-main{
+    color: #1E1E1E;
+}
+
+a {color: inherit;
+text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+body{
+    /* font-family: 'Nunito', sans-serif; */
+/* font-family: 'Montserrat', sans-serif;
+ */
+ font-family: "Poppins", sans-serif;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Montserrat', sans-serif;
+     
+
+}
+
+/* *****************************start navbar***************  */
+ .navbar ul li .nav-link  {
+    position: relative;
+  
+    font-weight: 400;
+    font-size: 14px;   
+   
+}
+
+
+ .nav-link.active::after {
+    position: absolute;
+    content: "";
+    top: 30px;;
+    left:0;
+    width: 80%;
+   height: 2px;
+    background-color:#343434;
+    margin-left: 6px;
+
+} 
+
+/* .nav-link.active{
+    color:white;   
+} */
+
+
+
+
+/* *****************************end navbar***************  */
+
+/* ***************start header******** */
+header{
+    color: #FFFFFF;
+
+}
+header .header-content {
+     
+    line-height:86.4px;
+    font-weight:600;
+    font-family: 'Montserrat', sans-serif;
+
+    /* font-family: 'Space Mono', monospace; */
+
+}
+header .header-content h1{
+    font-size:72px; 
+}
+
+
+
+header{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.664),rgba(0, 0, 0, 0.664)) ,url(../images/bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    
+}
+
+ header .header-content h2{
+    font-size:60px;
+     /* position: relative; */
+ }
+
+/* header .header-content h2 ::after{
+    content: "";
+    position: absolute;
+    background-color:#FFFFFF ;
+    right: 0px; 
+    top:0px;
+    width: 2px;
+    height: 100%;}  */
+
+
+header .header-content span{
+    width: 0px;
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: middle;
+    margin-top: -7px;
+}
+
+
+header .header-content span:nth-child(2){
+    animation:developer 8s infinite ;
+}
+
+header .header-content span:nth-child(1){
+    animation:designer 8s infinite ;
+}
+
+header .header-content span:nth-child(3){
+    animation:larry 8s infinite ;
+}
+
+@keyframes developer{
+    0% ,25%{
+        width:0px;
+    }
+    15%{
+        width:calc(var(--dev-letters)*33px); 
+        
+    }
+}
+
+@keyframes designer{
+    0% ,15%,25%,60%,75%,90%,100%{
+        width:0px;
+    }
+    50%{
+        width:calc(var(--des-letters)*33px);
+    }
+}
+
+@keyframes larry{
+    0% ,15%,25%,50%,100%{
+        width:0px;
+    }
+    75%{
+        width:calc(var(--lar-letters)*33px);
+    }
+}
+
+
+header .icons ul li {
+    width: 2rem;
+    height: 2rem;
+    cursor: pointer;
+    background-color: #0e0d0de7;
+}
+
+
+header .icons ul li i {
+    font-size: 14px;
+    
+}
+
+
+/* ***************end header******** */
+
+/* ************start about********* */
+#about .aboutsec{
+    position: relative;
+}
+.dots{
+background-image: url(../images/dots.png);
+background-repeat: repeat;
+width:366px;
+height: 380px;
+position: absolute;
+top:100px;
+left:0px;
+}
+ .hero{
+    position: absolute;
+    top:0px;
+    left:30px; 
+} 
+
+
+
+h3{
+    font-weight: 800;
+    font-size: 30px;
+}
+
+#about p{
+    	
+color:#748182;
+}
+
+#about .progress {
+    height: 25px;
+    box-shadow: 1px 1px 8px #1e1e1ea8 inset;
+}
+.progress-bar {
+    
+    background-color: black;
+}
+
+#about button .btn{
+    font-size: 14px;
+}
+#about .btn.b1{
+    background-color: #1E1E1E;
+    color :white;
+}
+
+ #about .btn.b1:hover{
+    background-color: white;
+    color:#353d3d;
+}
+#about .btn.b2:hover{
+    background-color:#1E1E1E;
+    color:white;
+}
+/* *****************************end about*************** */
+/* *****************start service************ */
+.heading h3{
+     font-weight:900; 
+    font-size: 40px;
+    line-height:44px;
+    color:#343434;
+    
+}
+
+.heading{
+    position: relative;
+}
+
+.head{
+    position: absolute;
+    top:0;
+    left:40%;
+}
+.dot{
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    width:195px;
+    height: 25px;
+    position: absolute;
+    top:27px;
+    left:40%;
+}
+
+
+
+
+#service p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 22.4px;
+}
+#service h6{
+     color:#343434;
+     font-size: 18px;
+     font-weight: 800;
+}
+
+ #service ul i{ 
+  
+   font-size: 24px;
+   background-color: #F7F7F7;
+
+}
+#service .icons{
+    transition: all 3s;
+}
+
+#service .icons:hover ul i{
+    background-color: black;
+    color:#FFFFFF
+
+}
+
+
+/* ************start portofolio work*********** */
+#work .dot{
+    width: 220px;
+}
+
+#work .nav-item,#work .nav-link{
+    border:0;
+    color:#222;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    position: relative;
+}
+
+#work .nav-item .active::after {
+    position: absolute;
+    content: "";
+    top: 32px;;
+    left:5px;
+    width: 75%;
+   height: 2px;
+    background-color:#343434;
+    margin-left: 6px;
+
+} 
+
+#work .workLayer h6{
+    font-size: 14px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 2px;
+
+}
+#work .work-layer ul li {
+    background-color: #1C1C1C;
+    color: white;
+    border: 1px solid #1C1C1C;
+}
+#work .work-layer ul li:hover {
+    background-color: white;
+    color: #1C1C1C;
+}
+#work .work-layer{
+    background-color: rgba(255, 255, 255, 0.801);
+    opacity: 0;
+    transition: all 1s;
+    width: 96.6%;
+    height: 96%;
+    top:6px;
+    left:6px;
+  
+}
+
+ #work .work-item:hover .work-layer{
+    opacity: 1; 
+    
+}
+
+
+
+
+
+/* ************end portofolio work*********** */
+
+
+
+/* ****************start testmonial client*********** */
+
+#client .dot{
+    width: 270px;
+}
+
+#client img{
+    width: 80px;
+}
+#client .carousel-indicators [data-bs-target]{
+    height: 13px;
+    width: 11px;
+    border-radius: 50%;
+}
+
+#client h6{
+    font-size:16px;
+    font-weight: 600;
+    color:#343434;
+}
+
+#client span{
+    color:#888888;
+    font-size: 12px;
+    font-family: 'Poppins', sans-serif;
+}
+/* ******************end testimonial client************* */
+/* *********************start counter************ */
+#counter h3{
+    font-size: 30px;
+    font-weight: 900;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bolder;
+}
+#counter p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color:#748182;
+}
+
+
+
+
+
+@keyframes numbers {
+    0% {
+        content: "74";
+    }
+    10% {
+        content: "300";
+    }
+    
+
+    20% {
+        content: "420";
+    }
+
+    30% {
+        content: "500";
+    }
+    
+    40% {
+        content: "620";
+    }
+    50% {
+        content: "780";
+    }
+    
+    60% {
+        content: "850";
+    }
+
+
+    100% {
+        content: "850";
+    }
+
+}
+
+@keyframes number2 {
+    0% {
+        content: "20";
+    }
+    10% {
+        content: "50";
+    }
+    
+
+    20% {
+        content: "70";
+    }
+    30% {
+        content: "90";
+    }
+
+    40% {
+        content: "120";
+    }
+    
+    50% {
+        content: "190";
+    }
+    60% {
+        content: "230";
+    }
+    
+
+    100% {
+        content: "230";
+    }
+
+}
+
+@keyframes number3 {
+    0% {
+        content: "1200";
+    }
+    10% {
+        content: "4850";
+    }
+    
+
+    20% {
+        content: "5270";
+    }
+    30% {
+        content: "6590";
+    }
+
+    40% {
+        content: "7120";
+    }
+    
+    50% {
+        content: "8740";
+    }
+    60% {
+        content: "9450";
+    }
+    
+
+    100% {
+        content: "9450";
+    }
+
+}
+
+@keyframes number4 {
+    0% {
+        content: "74";
+    }
+    10% {
+        content: "200";
+    }
+    
+
+    20% {
+        content: "320";
+    }
+
+    30% {
+        content: "400";
+    }
+    
+    40% {
+        content: "520";
+    }
+    50% {
+        content: "650";
+    }
+    
+    60% {
+        content: "780";
+    }
+
+
+    100% {
+        content: "780";
+    }
+
+}
+
+#counter .one h3::before {
+    content: "580";
+    animation: numbers 1s infinite;
+}
+
+
+#counter .two h3::before {
+    content: "230";
+    animation: number2 1s infinite ;
+}
+
+#counter .three h3::before {
+    content: "9450";
+    animation: number3 1s infinite;
+}
+
+
+#counter .four h3::before {
+    content: "780";
+    animation: number4 1s infinite;
+}
+
+
+
+/* *********************end counter************ */
+ 
+/* **************ourteam blog****** */
+
+#team .dot{
+    width: 220px;
+}
+
+#team .team-item{
+    transition: all 2s; 
+}
+
+#team .team-layer{
+    background-color: rgba(255, 255, 255, 0.9);
+    opacity: 0;
+    transition: all 1s;
+    width: 96.6%;
+    height: 74%;
+    top:6px;
+    left:6px;
+    transform: rotatey(180deg);
+  
+}
+
+ #team .team-item:hover .team-layer{
+    transform: rotatey(360deg);
+    opacity: 1; 
+    
+} 
+
+
+#team .team-layer ul li{
+    background-color: #1C1C1C;
+    color: white;
+    border: 1px solid #1C1C1C;
+
+
+}
+
+/* *************end team*********** */
+
+
+/* ****************start contact******* */
+#contact .dot{
+    width: 250px;
+}
+
+#contact .contact-item i{
+    color: #1C1C1C;
+    background-color: #EEEEEE;
+    font-size: 24px;
+    transition: all 1s;
+}
+
+#contact .contact-item:hover i{
+    color: #EEEEEE;
+    background-color: #1C1C1C;
+}
+
+#contact input, #contact textarea{
+    background-color: #EEEEEE;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #343;
+    font-weight: 400;
+    box-shadow: none;
+   border: none;
+
+
+}
+
+
+
+
+#contact button {
+   
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    border: 1px solid black;
+    transition: all 1s;
+}
+
+#contact button:hover {
+   background-color: #EEEEEE;
+   color: #1C1C1C;
+}
+
+
+/* ************end contact*********** */
+
+
+
+
+/* *******************start footer********** */
+footer p{
+    color:#998c8c;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+footer{
+    height: 100px;
+    background-color: #1C1C1C;
+}
+
+/* *******************end footer********** */
